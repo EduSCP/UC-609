@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PokeSnap</string>
+    <string name="intro_title">Bem-vindo ao PokeSnap!</string>
+    <string name="intro_description">Capture momentos únicos dos seus Pokémon favoritos. Transforme desenhos, peluches e objetos em registos da sua Pokédex!</string>
+    <string name="btn_pokedex">Ver Pokédex</string>
+    <string name="btn_gallery">Minha Galeria Snap</string>
+    <string name="pokeball_desc">Pokebola</string>
+</resources>
